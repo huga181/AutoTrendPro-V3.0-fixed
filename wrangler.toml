@@ -1,0 +1,15 @@
+name = "autotradepro-oauth"
+main = "worker.js"
+compatibility_date = "2026-08-17"
+
+[vars]
+FRONTEND_ORIGIN = "https://huga181.github.io"
+
+# Create a KV namespace and replace the placeholder IDs:
+# [[kv_namespaces]]
+# binding = "OAUTH_SESSIONS"
+# id = "YOUR_KV_NAMESPACE_ID"
+
+# Store these as encrypted Worker secrets:
+# npx wrangler secret put DERIV_CLIENT_ID
+# npx wrangler secret put DERIV_CLIENT_SECRET
